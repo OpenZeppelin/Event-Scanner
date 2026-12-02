@@ -62,7 +62,7 @@ jobs:
         # fail benchmark runs; Dependabot proposes each new release, so keep
         # this pin up to date.
         # https://bencher.dev/docs/how-to/github-actions/
-        uses: bencherdev/bencher@b2484bc6734c8e6da4fad141bd13527a11da3988 # v0.6.17
+        uses: bencherdev/bencher@ee597380226aee1d6a6e09646842ccbe3921878a # v0.6.18
 
       - name: Prepare benchmark state
         run: |
