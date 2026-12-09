@@ -33,7 +33,7 @@ jobs:
 
     steps:
       - name: Harden runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit
 
@@ -62,7 +62,7 @@ jobs:
         # fail benchmark runs; Dependabot proposes each new release, so keep
         # this pin up to date.
         # https://bencher.dev/docs/how-to/github-actions/
-        uses: bencherdev/bencher@b2484bc6734c8e6da4fad141bd13527a11da3988 # v0.6.17
+        uses: bencherdev/bencher@c1af422ce465c0caec8070ec00e1966ba24c0ef1 # v0.6.19
 
       - name: Prepare benchmark state
         run: |
